@@ -1,16 +1,40 @@
-# 原始测序数据（体积大，不入库）
-data/raw/
-
-# 分析中间产物与大对象
-results/
-figures/
-
-# R / RStudio 本地环境文件
+# R history and workspace
 .Rhistory
 .RData
 .Rproj.user/
-*.Rproj
 
-# 系统 / 编辑器临时文件
+# System files
 .DS_Store
 Thumbs.db
+
+# Large sequencing files
+*.fastq
+*.fq
+*.bam
+*.sam
+*.cram
+
+# Large single-cell files
+*.h5
+*.h5ad
+*.h5seurat
+*.loom
+*.rds
+*.mtx
+*.gz
+*.tar
+*.zip
+
+# Cell Ranger outputs
+outs/
+filtered_feature_bc_matrix/
+raw_feature_bc_matrix/
+
+# Large data folders
+data/raw/
+data/processed/
+results/objects/
+
+# Temporary files
+results/tmp/
+figures/tmp/
